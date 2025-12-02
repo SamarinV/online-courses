@@ -1,0 +1,94 @@
+.course-card {
+	background-color: white;
+	border-radius: 4px;
+	overflow: hidden;
+	box-shadow: var(--card-shadow);
+	transition: all 0.3s ease;
+	position: relative;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	animation: fadeIn 0.5s ease forwards;
+}
+
+.course-card:hover {
+	transform: translateY(-10px);
+	box-shadow: var(--hover-shadow);
+}
+
+.course-card:hover .course-card__price {
+	background-color: var(--accent-color);
+	color: white;
+}
+
+.course-card__header {
+	background: var(--gradient-default);
+	height: 10px;
+	width: 100%;
+	transition: transform 0.3s ease;
+}
+
+.course-card__content {
+	flex-grow: 1;
+	display: flex;
+	flex-direction: column;
+}
+
+.course-card__description {
+	padding: 24px;
+}
+
+.course-card__title {
+	margin-top: 20px;
+	font-size: 1.25rem;
+	font-weight: 900;
+	color: var(--text-dark);
+	line-height: 150%;
+	margin-bottom: 16px;
+}
+
+.course-card__price {
+	color: var(--primary-color);
+	font-weight: var(--font-weight-bold);
+	font-size: 1.125rem;
+	transition: all 0.3s ease;
+	display: inline-block;
+}
+
+.course-card__author {
+	display: inline-block;
+	color: var(--text-light);
+	font-size: 0.95rem;
+	font-weight: var(--font-weight-regular);
+}
+
+.course-card__author::before {
+	content: 'by |';
+	font-weight: var(--font-weight-regular);
+}
+
+.course-card__category {
+	padding: 1px 8px;
+	border-radius: 4px;
+	font-size: 0.875rem;
+	color: white;
+	font-weight: var(--font-weight-regular);
+	line-height: 150%;
+	width: fit-content;
+}
+
+.course-card__category_marketing {
+	background-color: #03CEA4;
+}
+.course-card__category_hr {
+	background-color: #F89828;
+}
+.course-card__category_management {
+	background-color: #5A87FC;
+}
+.course-card__category_design {
+	background-color: #F52F6E;
+}
+.course-card__category_development {
+	background-color: #7772F1;
+}

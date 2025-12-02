@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Online Courses</title>
+		<link rel="stylesheet" href="css/styles.css" />
+	</head>
+	<body class="page">
+		<header class="header">
+			<div class="container">
+				<h6 class="header__title">ENJOY YOUR STUDYING!</h6>
+				<h1 class="header__subtitle">Our online courses</h1>
+			</div>
+		</header>
+
+		<main class="main container">
+			<section class="filter-search">
+				<!-- Desctope filtr -->
+				<div class="filter filter_desktop">
+					<button class="filter__button filter__button_active" data-filter="all">All<sup>17</sup></button>
+					<button class="filter__button" data-filter="marketing">Marketing<sup>4</sup></button>
+					<button class="filter__button" data-filter="management">Management<sup>3</sup></button>
+					<button class="filter__button" data-filter="hr">HR & Recruiting<sup>4</sup></button>
+					<button class="filter__button" data-filter="design">Design<sup>4</sup></button>
+					<button class="filter__button" data-filter="development">Development<sup>4</sup></button>
+				</div>
+
+				<!-- Select filtr -->
+				<div class="filter filter_mobile">
+					<div class="filter__select-wrapper">
+						<select class="filter__select" id="mobileFilter">
+							<option value="all" selected>All Categories</option>
+							<option value="marketing">Marketing</option>
+							<option value="management">Management</option>
+							<option value="hr">HR & Recruiting</option>
+							<option value="design">Design</option>
+							<option value="development">Development</option>
+						</select>
+						<svg class="filter__select-arrow" width="12" height="8" viewBox="0 0 12 8" fill="none">
+							<path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+						</svg>
+					</div>
+				</div>
+
+				<!-- Search -->
+				<div class="search">
+					<input type="text" class="search__input" id="searchInput" placeholder="Search course..." />
+					<button class="search__button" id="searchButton">
+						<svg class="search__icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+							<path
+								d="M19 19L13 13M15 8C15 11.866 11.866 15 8 15C4.13401 15 1 11.866 1 8C1 4.13401 4.13401 1 8 1C11.866 1 15 4.13401 15 8Z"
+								stroke="currentColor"
+								stroke-width="2"
+								stroke-linecap="round"
+							/>
+						</svg>
+					</button>
+				</div>
+			</section>
+
+			<!-- Cards -->
+			<section class="courses">
+				<div class="courses__grid" id="coursesGrid"></div>
+			</section>
+
+			<div class="load-more">
+				<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<path
+						fill-rule="evenodd"
+						clip-rule="evenodd"
+						d="M2.09961 2C2.65189 2 3.09961 2.44772 3.09961 3V7.43632C4.75764 4.20928 8.11959 2 11.9996 2C16.3552 2 20.058 4.78413 21.4303 8.66675C21.6144 9.18747 21.3414 9.75879 20.8207 9.94284C20.3 10.1269 19.7287 9.85396 19.5446 9.33325C18.4459 6.22472 15.4813 4 11.9996 4C9.03957 4 6.45326 5.60799 5.06955 8H8.09957C8.65186 8 9.09957 8.44772 9.09957 9C9.09957 9.55228 8.65186 10 8.09957 10H2.09961C1.54732 10 1.09961 9.55228 1.09961 9V3C1.09961 2.44772 1.54732 2 2.09961 2Z"
+						fill="#424551"
+					/>
+					<path
+						fill-rule="evenodd"
+						clip-rule="evenodd"
+						d="M3.17664 14.0572C3.69736 13.8731 4.26868 14.146 4.45273 14.6668C5.55144 17.7753 8.51608 20 11.9978 20C14.9578 20 17.5441 18.392 18.9278 16H15.8978C15.3455 16 14.8978 15.5523 14.8978 15C14.8978 14.4477 15.3455 14 15.8978 14H21.8977C22.45 14 22.8977 14.4477 22.8977 15V21C22.8977 21.5523 22.45 22 21.8977 22C21.3455 22 20.8977 21.5523 20.8977 21V16.5637C19.2397 19.7907 15.8778 22 11.9978 22C7.64215 22 3.93936 19.2159 2.56705 15.3332C2.383 14.8125 2.65593 14.2412 3.17664 14.0572Z"
+						fill="#424551"
+					/>
+				</svg>
+				Load more
+			</div>
+		</main>
+
+		<script src="js/courses-data.js"></script>
+		<script src="js/filter.js"></script>
+		<script src="js/search.js"></script>
+		<script src="js/main.js"></script>
+	</body>
+</html>

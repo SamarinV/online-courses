@@ -1,0 +1,47 @@
+@import url('fonts.css');
+@import url('utils.css');
+@import url('blocks/header.css');
+@import url('blocks/filter.css');
+@import url('blocks/course-card.css');
+@import url('blocks/grid.css');
+@import url('blocks/search.css');
+@import url('blocks/load-more.css');
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.page {
+	font-family: 'Lato', sans-serif;
+	background-color: var(--bg-color);
+	color: var(--text-dark);
+	line-height: 1.6;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	background-image: url('../images//background.png');
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: contain;
+	background-position-y: 50px;
+}
+
+.main {
+	flex: 1;
+	padding-bottom: 80px;
+}
+
+.container {
+	max-width: 1230px;
+	margin: 0 auto;
+}
+
+@media (max-width: 1280px) {
+	.container {
+		padding: 0 20px;
+	}
+}
